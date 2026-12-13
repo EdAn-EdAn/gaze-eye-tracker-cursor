@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="360" viewBox="0 0 1200 360"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">gaze-eye-tracker-cursor</title>
+  <desc id="hero-desc">Two-stage anti-shiver webcam gaze cursor controller with 9-point quadratic calibration, 1 Euro filtering, and differential EAR wink clicks.</desc>
+
+  <rect width="1200" height="360" rx="20" fill="#0B0F14"/>
+  <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Left: Title & Concrete Value -->
+  <g id="title-block" transform="translate(56 54)">
+    <text x="0" y="20" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="1.5">HCI // WEBCAM GAZE CURSOR</text>
+
+    <text x="0" y="84" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="50" font-weight="700">gaze-eye-tracker-cursor</text>
+
+    <text x="0" y="132" fill="#9FB0C4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">Two-stage anti-shiver cursor control with 9-point</text>
+    <text x="0" y="162" fill="#9FB0C4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">quadratic calibration, 1 Euro filtering, and EAR winks.</text>
+
+    <!-- Metadata Pills -->
+    <g transform="translate(0 202)">
+      <rect x="0" y="0" width="186" height="40" rx="8" fill="#121923" stroke="#233042" stroke-width="1.5"/>
+      <text x="16" y="26" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">98.5% Jitter Cut</text>
+
+      <rect x="202" y="0" width="196" height="40" rx="8" fill="#121923" stroke="#233042" stroke-width="1.5"/>
+      <text x="218" y="26" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">9-Point SVD Fit</text>
+
+      <rect x="414" y="0" width="184" height="40" rx="8" fill="#121923" stroke="#233042" stroke-width="1.5"/>
+      <text x="430" y="26" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">6px Deadzone</text>
+    </g>
+  </g>
+
+  <!-- Right: Project-Native 3x3 Calibration & Gaze Reticle Specimen -->
+  <g id="gaze-specimen" transform="translate(744 42)">
+    <rect x="0" y="0" width="400" height="276" rx="14" fill="#121923" stroke="#233042" stroke-width="2"/>
+
+    <!-- Top/Bottom 10% Auto-Scroll Zones -->
+    <rect x="2" y="2" width="396" height="28" rx="12" fill="#162231"/>
+    <text x="200" y="22" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">TOP 10% AUTO-SCROLL UP</text>
+
+    <rect x="2" y="246" width="396" height="28" rx="12" fill="#162231"/>
+    <text x="200" y="266" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">BOT 10% AUTO-SCROLL DOWN</text>
+
+    <!-- 3x3 Calibration Grid Targets (15%, 50%, 85%) -->
+    <circle cx="72" cy="68" r="6" fill="#334155"/>
+    <circle cx="200" cy="68" r="6" fill="#334155"/>
+    <circle cx="328" cy="68" r="6" fill="#334155"/>
+
+    <circle cx="72" cy="138" r="6" fill="#334155"/>
+    <circle cx="200" cy="138" r="6" fill="#334155"/>
+    <circle cx="328" cy="138" r="6" fill="#334155"/>
+
+    <circle cx="72" cy="208" r="6" fill="#334155"/>
+    <circle cx="200" cy="208" r="6" fill="#334155"/>
+    <circle cx="328" cy="208" r="6" fill="#334155"/>
+
+    <!-- Gaze Trajectory Curve -->
+    <path d="M 72 208 C 118 190, 148 152, 200 138 S 276 92, 328 68"
+          fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Active Pulsing Calibration Reticle at (328, 68) -->
+    <circle cx="328" cy="68" r="24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="328" cy="68" r="14" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="328" cy="68" r="5" fill="#F59E0B"/>
+
+    <!-- Origin Fixation Marker -->
+    <circle cx="72" cy="208" r="10" fill="none" stroke="#34D399" stroke-width="2"/>
+  </g>
+</svg>
