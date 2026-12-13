@@ -10,7 +10,13 @@ Hands-free webcam cursor controller built around a **two-stage anti-shiver pipel
 
 ## Explainer Video & Measured Signal Proof
 
-> **Explainer Video:** [Watch `explainer_demo.mp4`](./explainer_demo.mp4) — 4:3 (`1280×960`) Ligne-Claire Ink Story walkthrough of the two-stage anti-shiver pipeline, 9-point quadratic calibration, and differential EAR wink detection.
+<p align="center">
+  <a href="./explainer_demo.mp4">
+    <img src="./explainer_preview.gif" alt="Watch 4:3 Architecture Explainer (click for full MP4 with audio)" width="85%" />
+  </a>
+</p>
+
+> *Click the preview above to open the full 4:3 (`1280×960`) Ligne-Claire explainer video ([`explainer_demo.mp4`](./explainer_demo.mp4)) with handpan audio.*
 
 <p align="center">
   <img src="./latency_smoothing.svg" width="100%" alt="Observed 1 Euro Filter variance reduction from 5.827 to 0.088 (98.49% jitter cut) and saccade step response">
