@@ -1,0 +1,30 @@
+{
+  "project": "gaze-eye-tracker-cursor",
+  "test_suite": "test_eye_tracker.py",
+  "screen_resolution": "1920x1080",
+  "one_euro_filter_2d": {
+    "sample_rate_hz": 30.3,
+    "noise_sigma_px": 3.0,
+    "raw_variance_x": 5.827,
+    "filtered_variance_x": 0.088,
+    "variance_reduction_pct": 98.49,
+    "min_cutoff_default": 0.4,
+    "beta_default": 0.01
+  },
+  "nine_point_calibration": {
+    "grid": "3x3 (15%..85%)",
+    "polynomial_degree": 2,
+    "feature_terms": 6,
+    "mean_error_px": 0.0,
+    "max_error_px": 0.0
+  },
+  "interaction_thresholds": {
+    "smoothness_slider_default": 80,
+    "deadzone_radius_px": 6.0,
+    "autoscroll_top_pct": 10,
+    "autoscroll_bottom_pct": 10,
+    "ear_blink_threshold": 0.17,
+    "ear_open_diff_threshold": 0.045,
+    "blink_cooldown_sec": 0.45
+  }
+}
