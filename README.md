@@ -8,7 +8,9 @@ Hands-free webcam cursor controller built around a **two-stage anti-shiver pipel
 
 ---
 
-## Measured Signal Proof
+## Explainer Video & Measured Signal Proof
+
+> **Explainer Video:** [Watch `explainer_demo.mp4`](./explainer_demo.mp4) — 4:3 (`1280×960`) Ligne-Claire Ink Story walkthrough of the two-stage anti-shiver pipeline, 9-point quadratic calibration, and differential EAR wink detection.
 
 <p align="center">
   <img src="./latency_smoothing.svg" width="100%" alt="Observed 1 Euro Filter variance reduction from 5.827 to 0.088 (98.49% jitter cut) and saccade step response">
@@ -61,4 +63,5 @@ python test_eye_tracker.py
 | [`hero_banner.svg`](./hero_banner.svg) | Project-native SVG hero banner |
 | [`architecture_diagram.svg`](./architecture_diagram.svg) | Five-stage signal pipeline diagram |
 | [`latency_smoothing.svg`](./latency_smoothing.svg) | Observed jitter variance reduction & step-response chart |
+| [`explainer_demo.mp4`](./explainer_demo.mp4) | 4:3 (`1280×960`) Ligne-Claire Ink Story architecture explainer video |
 | [`LICENSE`](./LICENSE) | MIT License |
