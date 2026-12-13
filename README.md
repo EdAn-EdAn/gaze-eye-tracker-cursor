@@ -1,3 +1,7 @@
+
+
+
+
 <p align="center">
   <img src="./hero_banner.svg" width="100%" alt="gaze-eye-tracker-cursor: two-stage anti-shiver webcam gaze cursor controller with 9-point quadratic calibration, 1 Euro filtering, and differential EAR wink clicks">
 </p>
@@ -10,13 +14,7 @@ Hands-free webcam cursor controller built around a **two-stage anti-shiver pipel
 
 ## Explainer Video & Measured Signal Proof
 
-<p align="center">
-  <a href="./explainer_demo.mp4">
-    <img src="./explainer_preview.gif" alt="Watch 4:3 Architecture Explainer (click for full MP4 with audio)" width="85%" />
-  </a>
-</p>
-
-> *Click the preview above to open the full 4:3 (`1280×960`) Ligne-Claire explainer video ([`explainer_demo.mp4`](./explainer_demo.mp4)) with handpan audio.*
+https://github.com/user-attachments/assets/169c43a1-d840-4d5e-b02b-7580221587c8
 
 <p align="center">
   <img src="./latency_smoothing.svg" width="100%" alt="Observed 1 Euro Filter variance reduction from 5.827 to 0.088 (98.49% jitter cut) and saccade step response">
