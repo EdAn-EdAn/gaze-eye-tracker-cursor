@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GazeCalibrationProfile",
+  "description": "Sanitized schema for persistent 9-point quadratic gaze calibration profiles.",
+  "type": "object",
+  "required": ["screen_w", "screen_h", "weights_x", "weights_y", "timestamp"],
+  "properties": {
+    "screen_w": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Display width in pixels at calibration time."
+    },
+    "screen_h": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Display height in pixels at calibration time."
+    },
+    "weights_x": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 6,
+      "maxItems": 6,
+      "description": "6 quadratic polynomial coefficients [1, gx, gy, gx^2, gy^2, gx*gy] for X."
+    },
+    "weights_y": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 6,
+      "maxItems": 6,
+      "description": "6 quadratic polynomial coefficients [1, gx, gy, gx^2, gy^2, gx*gy] for Y."
+    },
+    "timestamp": {
+      "type": "number",
+      "description": "Unix epoch timestamp when the profile was fitted."
+    },
+    "calibration_pairs": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": ["gaze", "screen"],
+        "properties": {
+          "gaze": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "screen": {
+            "type": "array",
+            "items": { "type": "integer" },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
